@@ -1,0 +1,8 @@
+{
+  "name": "Construction Site AI Agent",
+  "description": "An AI agent that transforms raw site inputs (voice notes, messages, photos) into structured, compliant daily reports automatically, reducing admin overhead and improving documentation accuracy.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}
